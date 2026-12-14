@@ -504,7 +504,7 @@
   }
 
   function renderAnual() {
-    document.title = `Painel anual ${ANO} · Controle Financeiro`;
+    document.title = `JOSIAS ${ANO} · Controle Financeiro`;
     const linhas = MESES.map(m => ({ m, c: calcMes(m.id) }));
     const T = { ent: 0, fix: 0, varr: 0, out: 0, sai: 0, sob: 0 };
     linhas.forEach(({ c }) => {
@@ -518,8 +518,8 @@
 
     $('#app').innerHTML = `
       <section class="hero">
-        <p class="eyebrow">Resumo financeiro anual — ${ANO}</p>
-        <h1>Olá, ${esc(db.nome)}! Bem-vindo ao seu controle financeiro de ${ANO}</h1>
+        <p class="eyebrow">Controle Financeiro JOSIAS — ${ANO}</p>
+        <h1>Olá, JOSIAS! Bem-vindo ao seu controle financeiro de ${ANO}</h1>
         <p class="texto">Este é o seu painel central para acompanhar entradas, metas, reserva e cada passo das suas conquistas ao longo do ano. Organize seus meses com clareza e faça ${ANO} render ainda mais!</p>
       </section>
 
